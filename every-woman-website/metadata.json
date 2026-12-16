@@ -1,0 +1,6 @@
+{
+  "name": "Every Woman Tested",
+  "description": "Every Woman Tested brings simple, early health testing to women and communities who are too often overlooked across the US and Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
